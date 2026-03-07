@@ -5,4 +5,4 @@ This is a python program that basically acts as a simple pgp client, it is meant
 
 
 
-Im building it atm, im like 20% done. Ill be done in a week tops.
+Im building it atm, im like 20% done. Ill be done in a week tops.   mb (;
